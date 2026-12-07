@@ -100,10 +100,10 @@ export default function Footer() {
 
         {/* Bottom Footer */}
         <div className="flex flex-col justify-between gap-4 border-t border-white/10 py-6 text-xs text-[#B8B1A5] md:flex-row md:items-center">
-
+{/* 
           <p>
             © {new Date().getFullYear()} RASHK. All rights reserved.
-          </p>
+          </p> */}
 
           <div className="flex flex-wrap gap-6">
             <Link href="/privacy-policy">
