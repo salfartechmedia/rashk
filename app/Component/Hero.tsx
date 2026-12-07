@@ -46,7 +46,7 @@ export default function Hero() {
               that speaks through simplicity.
             </p>
 
-            {/* CTA */}
+            {/* CTA Buttons */}
             <div className="mt-9 flex flex-wrap items-center gap-5">
 
               <Link
@@ -54,6 +54,7 @@ export default function Hero() {
                 className="group flex items-center gap-5 bg-[#292722] px-7 py-4 text-xs tracking-[0.15em] text-[#F3EBDD] transition-all hover:bg-[#514A3F]"
               >
                 SHOP NOW
+
                 <ArrowUpRight
                   size={17}
                   className="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
@@ -78,16 +79,17 @@ export default function Hero() {
 
           </div>
 
-          {/* Right Image */}
+          {/* Right Fashion Image */}
           <div className="relative">
 
             <div className="relative aspect-[4/5] overflow-hidden bg-[#E5DCCB]">
 
               <Image
-                src="/images/rashk-hero.jpg"
-                alt="RASHK contemporary menswear editorial"
+                src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1200&q=85"
+                alt="RASHK premium menswear fashion campaign"
                 fill
                 priority
+                unoptimized
                 sizes="(max-width: 768px) 100vw, 55vw"
                 className="object-cover object-center transition-transform duration-700 hover:scale-[1.03]"
               />
@@ -96,12 +98,15 @@ export default function Hero() {
 
             {/* Floating Label */}
             <div className="absolute -bottom-5 -left-3 bg-[#E9DFCD] px-5 py-4 sm:-left-6">
+
               <p className="text-[9px] tracking-[0.2em] text-[#8B7355]">
                 NEW SEASON
               </p>
+
               <p className="mt-1 font-serif text-lg italic text-[#292722]">
                 The Essentials
               </p>
+
             </div>
 
             {/* Side Label */}
@@ -115,6 +120,7 @@ export default function Hero() {
 
         {/* Bottom Bar */}
         <div className="flex items-center justify-between border-t border-[#292722]/15 py-5">
+
           <span className="text-[9px] tracking-[0.2em] text-[#8B7355]">
             RASHK® — CONTEMPORARY MENSWEAR
           </span>
@@ -122,6 +128,7 @@ export default function Hero() {
           <span className="text-[9px] tracking-[0.2em] text-[#8B7355]">
             01 / 03
           </span>
+
         </div>
 
       </div>
